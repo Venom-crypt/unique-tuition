@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/unique-tuition/static/css/main.79b77335.css",
+    "main.js": "/unique-tuition/static/js/main.aa258ea5.js",
+    "index.html": "/unique-tuition/index.html",
+    "main.79b77335.css.map": "/unique-tuition/static/css/main.79b77335.css.map",
+    "main.aa258ea5.js.map": "/unique-tuition/static/js/main.aa258ea5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.79b77335.css",
+    "static/js/main.aa258ea5.js"
+  ]
+}
